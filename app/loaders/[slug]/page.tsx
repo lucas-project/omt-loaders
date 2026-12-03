@@ -14,7 +14,12 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const l = getLoader(params.slug);
   if (!l) return {};
-  return pageMeta("en", `/loaders/${l.slug}`, `${l.name.en} loading animation: free copy-paste code`, `${l.blurb.en} Free HTML and React snippet, CC BY 4.0.`);
+  return pageMeta(
+    "en",
+    `/loaders/${l.slug}`,
+    `${l.name.en} loading animation — free React / shadcn component`,
+    `${l.blurb.en} Install with one shadcn command or copy the React component. MIT License.`,
+  );
 }
 
 export default function Page({ params }: { params: { slug: string } }) {

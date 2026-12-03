@@ -14,7 +14,12 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const l = getLoader(params.slug);
   if (!l) return {};
-  return pageMeta("zh", `/loaders/${l.slug}`, `${l.name.zh}加载动画：免费复制代码`, `${l.blurb.zh}免费 HTML 与 React 代码，CC BY 4.0。`);
+  return pageMeta(
+    "zh",
+    `/loaders/${l.slug}`,
+    `${l.name.zh}加载动画 — 免费 React / shadcn 组件`,
+    `${l.blurb.zh}一条 shadcn 命令安装，或直接复制 React 组件。MIT 许可。`,
+  );
 }
 
 export default function Page({ params }: { params: { slug: string } }) {
