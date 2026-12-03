@@ -17,7 +17,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "MIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "MIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "comet-orbit",
@@ -36,7 +36,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <CometOrbit size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <CometOrbit size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "black-hole",
@@ -55,7 +55,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <BlackHole size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <BlackHole size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "gravitational-waves",
@@ -74,7 +74,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <GravitationalWaves size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <GravitationalWaves size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "moon-phases",
@@ -93,7 +93,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <MoonPhases size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <MoonPhases size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "pulsar",
@@ -112,7 +112,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Pulsar size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Pulsar size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "saturn-rings",
@@ -131,7 +131,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <SaturnRings size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <SaturnRings size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "binary-stars",
@@ -150,7 +150,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <BinaryStars size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <BinaryStars size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "golden-solar-system",
@@ -169,7 +169,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <GoldenSolarSystem size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <GoldenSolarSystem size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "lightning",
@@ -188,7 +188,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Lightning size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Lightning size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "arc-ring",
@@ -207,7 +207,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <ArcRing size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <ArcRing size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "atom",
@@ -226,7 +226,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Atom size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Atom size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "spirograph",
@@ -245,7 +245,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Spirograph size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Spirograph size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "honeycomb-ripple",
@@ -262,7 +262,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <HoneycombRipple size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <HoneycombRipple size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "nautilus",
@@ -281,7 +281,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Nautilus size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Nautilus size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "jellyfish",
@@ -300,7 +300,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Jellyfish size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Jellyfish size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "golden-tree",
@@ -319,7 +319,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <GoldenTree size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <GoldenTree size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "pinecone",
@@ -338,7 +338,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Pinecone size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Pinecone size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "starling-flock",
@@ -357,7 +357,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <StarlingFlock size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <StarlingFlock size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "fireflies",
@@ -376,7 +376,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Fireflies size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Fireflies size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "iris",
@@ -395,7 +395,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Iris size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Iris size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "starfish",
@@ -414,7 +414,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Starfish size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Starfish size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "cell-division",
@@ -433,7 +433,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <CellDivision size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <CellDivision size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "peacock-eyespot",
@@ -450,7 +450,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <PeacockEyespot size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <PeacockEyespot size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "koi",
@@ -469,7 +469,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Koi size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Koi size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "anemone",
@@ -488,7 +488,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Anemone size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Anemone size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "fish-school",
@@ -507,7 +507,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <FishSchool size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <FishSchool size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "mimosa",
@@ -526,7 +526,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Mimosa size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Mimosa size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "dandelion",
@@ -545,7 +545,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Dandelion size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Dandelion size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "bloom",
@@ -564,7 +564,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Bloom size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Bloom size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "amoeba",
@@ -583,7 +583,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Amoeba size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Amoeba size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "cuttlefish",
@@ -602,7 +602,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Cuttlefish size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Cuttlefish size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "compound-eye",
@@ -621,7 +621,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <CompoundEye size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <CompoundEye size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     },
     {
       "name": "sun",
@@ -638,7 +638,7 @@
           "type": "registry:ui"
         }
       ],
-      "docs": "Usage: <Sun size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com"
+      "docs": "Usage: <Sun size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com"
     }
   ]
 }

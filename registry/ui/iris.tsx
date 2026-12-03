@@ -1,8 +1,7 @@
 /*!
  * Iris loading animation, from onemilliontools.com
- * Copyright (c) 2026 onemilliontools.com
- * License: MIT
- * A link back to onemilliontools.com is welcome but not required.
+ * MIT License, Copyright (c) 2026 onemilliontools.com
+ * Keep this notice in copies of the file. Linking back to onemilliontools.com is appreciated, not required.
  */
 "use client";
 

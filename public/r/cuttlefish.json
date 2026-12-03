@@ -10,11 +10,11 @@
   "files": [
     {
       "path": "registry/ui/cuttlefish.tsx",
-      "content": "/*!\n * Cuttlefish Skin loading animation, from onemilliontools.com\n * Copyright (c) 2026 onemilliontools.com\n * License: MIT\n * A link back to onemilliontools.com is welcome but not required.\n */\n\"use client\";\n\nimport { CanvasLoader, type CanvasLoaderProps, type LoaderApi, type LoaderSpec } from \"@/components/ui/canvas-loader\";\n\nconst spec: LoaderSpec = {\n  w: 96, h: 96, label: \"Cuttlefish Skin\",\n  create(g: LoaderApi) {\n    const { x, dot, P, TH, TAU, mix, fr, hx, pal } = g, D = Math.PI / 180, PHI = (1 + Math.sqrt(5)) / 2;\n    return (t=>{\n        const col=P(8);\n        x.clearRect(0,0,96,96);\n        for(let i=0;i<8;i++)for(let j=0;j<8;j++){\n          const v=(Math.sin(i*.62+t*.003)+Math.sin(j*.55-t*.0026)+Math.sin((i+j)*.42+t*.0021))/3,k=(v+1)/2;\n          dot(x,9.5+i*11,9.5+j*11,.8+3.8*k,col[Math.min(7,Math.floor(k*8))],.45+.55*k);\n        }\n        x.globalAlpha=1;\n      });\n  }\n};\n\nfunction Cuttlefish(props: CanvasLoaderProps) {\n  return <CanvasLoader spec={spec} {...props} />;\n}\n\nexport { Cuttlefish };\n",
+      "content": "/*!\n * Cuttlefish Skin loading animation, from onemilliontools.com\n * MIT License, Copyright (c) 2026 onemilliontools.com\n * Keep this notice in copies of the file. Linking back to onemilliontools.com is appreciated, not required.\n */\n\"use client\";\n\nimport { CanvasLoader, type CanvasLoaderProps, type LoaderApi, type LoaderSpec } from \"@/components/ui/canvas-loader\";\n\nconst spec: LoaderSpec = {\n  w: 96, h: 96, label: \"Cuttlefish Skin\",\n  create(g: LoaderApi) {\n    const { x, dot, P, TH, TAU, mix, fr, hx, pal } = g, D = Math.PI / 180, PHI = (1 + Math.sqrt(5)) / 2;\n    return (t=>{\n        const col=P(8);\n        x.clearRect(0,0,96,96);\n        for(let i=0;i<8;i++)for(let j=0;j<8;j++){\n          const v=(Math.sin(i*.62+t*.003)+Math.sin(j*.55-t*.0026)+Math.sin((i+j)*.42+t*.0021))/3,k=(v+1)/2;\n          dot(x,9.5+i*11,9.5+j*11,.8+3.8*k,col[Math.min(7,Math.floor(k*8))],.45+.55*k);\n        }\n        x.globalAlpha=1;\n      });\n  }\n};\n\nfunction Cuttlefish(props: CanvasLoaderProps) {\n  return <CanvasLoader spec={spec} {...props} />;\n}\n\nexport { Cuttlefish };\n",
       "type": "registry:ui"
     }
   ],
-  "docs": "Usage: <Cuttlefish size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT License. A link back to onemilliontools.com is welcome but not required: https://loading.onemilliontools.com",
+  "docs": "Usage: <Cuttlefish size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nMIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: https://loading.onemilliontools.com",
   "categories": [
     "bio"
   ]

@@ -24,7 +24,7 @@ const { LOADERS } = await import(pathToFileURL(tmp).href + "?t=" + Date.now());
 
 const pascal = (s) => s.split("-").map((p) => p[0].toUpperCase() + p.slice(1)).join("");
 const url = (name) => `${SITE_URL}/r/${name}.json`;
-const credit = `MIT License. A link back to onemilliontools.com is welcome but not required: ${SITE_URL}`;
+const credit = `MIT licensed. Keep the notice at the top of the file. Linking to onemilliontools.com is appreciated: ${SITE_URL}`;
 
 // 2. registry.json
 const items = [

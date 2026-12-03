@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
 import { SITE_URL, pathFor, type Locale } from "./site";
 
-const abs = (locale: Locale, path: string) => `${SITE_URL}${pathFor(locale, path)}`;
+const abs = (locale: Locale, path: string) => `${SITE_URL}${path === "/" && locale === "en" ? "" : pathFor(locale, path)}`;
 
-/** Title, description, canonical and hreflang alternates for one page. `path` is locale-less ("/", "/license", "/loaders/x"). */
-export function pageMeta(locale: Locale, path: string, title: string, description: string): Metadata {
+/** Share image for a page: public/og/<name>.png (generate with scripts/og/make_og.py). */
+export const ogImage = (name: string) => `${SITE_URL}/og/${name}.png`;
+
+/** Title, description, canonical, hreflang alternates and share images for one page. `path` is locale-less ("/", "/license", "/loaders/x"). */
+export function pageMeta(locale: Locale, path: string, title: string, description: string, image = "home"): Metadata {
+  const img = ogImage(image);
   return {
     title,
     description,
@@ -19,7 +23,10 @@ export function pageMeta(locale: Locale, path: string, title: string, descriptio
       siteName: "Loaders",
       type: "website",
       locale: locale === "zh" ? "zh_CN" : "en_US",
+      images: [{ url: img, width: 1200, height: 630, alt: title }],
     },
-    twitter: { card: "summary", title, description },
+    twitter: { card: "summary_large_image", title, description, images: [img] },
   };
 }
+
+export { abs as absoluteUrl };

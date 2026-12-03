@@ -224,3 +224,13 @@ img, svg, canvas { max-width: 100%; }
   *, *::before, *::after { transition: none !important; }
   .brand__mark { animation: none; }
 }
+
+.faq { padding: 8px 0 96px; }
+.faq__grid { display: grid; gap: 48px; grid-template-columns: 1fr; }
+@media (min-width: 900px) { .faq__grid { grid-template-columns: 1fr 1.2fr; gap: 72px; } }
+.faq .h2 { margin-bottom: 16px; }
+.faq .code { margin-top: 16px; }
+.faq__item { border-top: 1px solid var(--line, rgba(0,0,0,.12)); padding: 14px 0; }
+.faq__item:last-of-type { border-bottom: 1px solid var(--line, rgba(0,0,0,.12)); }
+.faq__item summary { cursor: pointer; font-weight: 600; list-style-position: inside; }
+.faq__item p { margin-top: 10px; }

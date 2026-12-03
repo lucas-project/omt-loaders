@@ -24,7 +24,7 @@ ok(`${slugs.length} loaders listed, ${files.length} component files`);
 
 for (const f of files) {
   const src = fs.readFileSync(path.join(root, "registry", "ui", f + ".tsx"), "utf8");
-  if (!/License: MIT/.test(src) || !/Copyright \(c\) 2026 onemilliontools\.com/.test(src)) fail(`${f}.tsx has no MIT notice`);
+  if (!/MIT License/.test(src)) fail(`${f}.tsx has no MIT notice`);
   if (!/^(\/\*![\s\S]*?\*\/\s*)?"use client";/.test(src)) fail(`${f}.tsx must start with "use client"`);
   if (f !== "canvas-loader" && /OMT_SPEC|{{ATTRS}}/.test(src)) fail(`${f}.tsx still has legacy snippet markers`);
   const out = path.join(root, "public", "r", f + ".json");

@@ -1,6 +1,6 @@
 export const SITE_URL = (process.env.NEXT_PUBLIC_LOADERS_URL || "https://loading.onemilliontools.com").replace(/\/$/, "");
 export const MAIN_URL = "https://onemilliontools.com";
-export const LICENSE_URL = "https://opensource.org/licenses/MIT";
+export const LICENSE_URL = "https://opensource.org/license/mit";
 export const CREDIT_NAME = "onemilliontools.com";
 
 export const LOCALES = ["en", "zh"] as const;

@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { DICT } from "../lib/i18n";
 import { PRESETS, SPEED_MAX, SPEED_MIN } from "../lib/presets";
 import { LOADERS, activeCategories, getLoader, type CategoryId } from "../lib/registry";
-import { pathFor, type Locale } from "../lib/site";
+import { pathFor, registryUrl, type Locale } from "../lib/site";
 import { LoaderCard } from "./LoaderCard";
 import { LoaderPreview } from "./LoaderPreview";
 import { useStudio } from "./StudioProvider";
@@ -139,6 +139,31 @@ export function HomeView({ locale }: { locale: Locale }) {
               ))}
             </div>
           )}
+        </div>
+      </section>
+
+      <section className="faq" aria-labelledby="faq-title">
+        <div className="wrap faq__grid">
+          <div>
+            <h2 id="install-title" className="h2">
+              {t.home.installTitle}
+            </h2>
+            <p className="prose">{t.home.installBody}</p>
+            <pre className="code" tabIndex={0}>
+              <code>{`npx shadcn@latest add ${registryUrl("arc-ring")}`}</code>
+            </pre>
+          </div>
+          <div>
+            <h2 id="faq-title" className="h2">
+              {t.home.faqTitle}
+            </h2>
+            {t.home.faq.map((f) => (
+              <details key={f.q} className="faq__item">
+                <summary>{f.q}</summary>
+                <p className="prose">{f.a}</p>
+              </details>
+            ))}
+          </div>
         </div>
       </section>
     </>

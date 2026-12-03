@@ -66,4 +66,5 @@ The site is a static export. `NEXT_PUBLIC_LOADERS_URL` (in `.env.production`) mu
 
 ## License
 
-[MIT](LICENSE). Free for personal and commercial use. Attribution is not required; a link back to onemilliontools.com is welcome.
+[MIT](LICENSE). Use the animations in personal and commercial projects for free; keep the copyright notice with the code.
+A link back to onemilliontools.com is appreciated but not required.
