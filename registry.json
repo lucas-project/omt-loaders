@@ -1,0 +1,644 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "omt-loaders",
+  "homepage": "https://loading.onemilliontools.com",
+  "items": [
+    {
+      "name": "canvas-loader",
+      "type": "registry:ui",
+      "title": "Canvas Loader",
+      "description": "Shared runtime for the canvas loading animations: HiDPI, colours, speed, pauses off screen, honours reduced motion.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/canvas-loader.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Free to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "comet-orbit",
+      "type": "registry:ui",
+      "title": "Comet Orbit",
+      "description": "A comet swings round its sun on a stretched ellipse, trailing two tails.",
+      "categories": [
+        "cosmos"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/comet-orbit.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <CometOrbit size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "black-hole",
+      "type": "registry:ui",
+      "title": "Black Hole",
+      "description": "Disk particles spiral inward past a glowing photon ring.",
+      "categories": [
+        "cosmos"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/black-hole.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <BlackHole size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "gravitational-waves",
+      "type": "registry:ui",
+      "title": "Gravitational Waves",
+      "description": "Two stars spiral together, ripple spacetime, then merge in a flash.",
+      "categories": [
+        "cosmos"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/gravitational-waves.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <GravitationalWaves size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "moon-phases",
+      "type": "registry:ui",
+      "title": "Moon Phases",
+      "description": "A full lunar cycle, new moon to new moon, in three seconds.",
+      "categories": [
+        "cosmos"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/moon-phases.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <MoonPhases size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "pulsar",
+      "type": "registry:ui",
+      "title": "Pulsar",
+      "description": "A lighthouse star sweeps two beams round, and each pass sends out a ripple.",
+      "categories": [
+        "cosmos"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/pulsar.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Pulsar size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "saturn-rings",
+      "type": "registry:ui",
+      "title": "Saturn Rings",
+      "description": "A tilted ring of particles: inner ones race, outer ones trail behind.",
+      "categories": [
+        "cosmos"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/saturn-rings.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <SaturnRings size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "binary-stars",
+      "type": "registry:ui",
+      "title": "Binary Stars",
+      "description": "Two stars circle their shared centre of mass, with a small planet far outside.",
+      "categories": [
+        "cosmos"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/binary-stars.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <BinaryStars size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "golden-solar-system",
+      "type": "registry:ui",
+      "title": "Golden Solar System",
+      "description": "Five planets at orbit radii growing by φ, each on its Kepler period.",
+      "categories": [
+        "cosmos"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/golden-solar-system.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <GoldenSolarSystem size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "lightning",
+      "type": "registry:ui",
+      "title": "Lightning",
+      "description": "A storm cloud, a stepped leader, a flash, then afterglow. Every strike is different.",
+      "categories": [
+        "electric"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/lightning.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Lightning size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "arc-ring",
+      "type": "registry:ui",
+      "title": "Arc Ring",
+      "description": "Two counter-rotating rings of electric arc with bright heads and fading tails.",
+      "categories": [
+        "electric"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/arc-ring.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <ArcRing size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "atom",
+      "type": "registry:ui",
+      "title": "Atom",
+      "description": "Three electrons on tilted orbits, with the orbits themselves left invisible.",
+      "categories": [
+        "electric"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/atom.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Atom size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "spirograph",
+      "type": "registry:ui",
+      "title": "Spirograph",
+      "description": "A pen point draws a five-petal flower and its trail fades behind.",
+      "categories": [
+        "geometry"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/spirograph.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Spirograph size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "honeycomb-ripple",
+      "type": "registry:ui",
+      "title": "Honeycomb Ripple",
+      "description": "Nineteen hexagons light up ring by ring from the centre. Pure CSS and SVG.",
+      "categories": [
+        "geometry"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/ui/honeycomb-ripple.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <HoneycombRipple size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "nautilus",
+      "type": "registry:ui",
+      "title": "Nautilus",
+      "description": "A logarithmic shell whose chamber walls light up one after another.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/nautilus.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Nautilus size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "jellyfish",
+      "type": "registry:ui",
+      "title": "Jellyfish",
+      "description": "A bell that squeezes fast and relaxes slowly, tentacles lagging behind.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/jellyfish.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Jellyfish size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "golden-tree",
+      "type": "registry:ui",
+      "title": "Golden Fractal Tree",
+      "description": "A tree grows generation by generation and sways in the wind.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/golden-tree.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <GoldenTree size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "pinecone",
+      "type": "registry:ui",
+      "title": "Pinecone Spirals",
+      "description": "Dots at 137.5° reveal 21 spiral arms as a wave runs through them.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/pinecone.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Pinecone size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "starling-flock",
+      "type": "registry:ui",
+      "title": "Starling Flock",
+      "description": "Thirty-four birds follow three simple rules and flock by themselves.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/starling-flock.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <StarlingFlock size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "fireflies",
+      "type": "registry:ui",
+      "title": "Synchronising Fireflies",
+      "description": "Forty-four fireflies drift between flashing alone and flashing together.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/fireflies.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Fireflies size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "iris",
+      "type": "registry:ui",
+      "title": "Iris",
+      "description": "Seventy-two fibres radiate from a pupil that opens and closes.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/iris.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Iris size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "starfish",
+      "type": "registry:ui",
+      "title": "Starfish",
+      "description": "Five arms breathe in and out while tube-feet light up along each one.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/starfish.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Starfish size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "cell-division",
+      "type": "registry:ui",
+      "title": "Cell Division",
+      "description": "Metaballs split 1 → 2 → 4 → 2 → 1 and merge back, a seamless loop.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/cell-division.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <CellDivision size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "peacock-eyespot",
+      "type": "registry:ui",
+      "title": "Peacock Eyespot",
+      "description": "Five concentric rings shrink inward in a ripple. Pure CSS and SVG.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/ui/peacock-eyespot.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <PeacockEyespot size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "koi",
+      "type": "registry:ui",
+      "title": "Koi Yin-Yang",
+      "description": "Two koi chase each other round a circle, tails waving.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/koi.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Koi size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "anemone",
+      "type": "registry:ui",
+      "title": "Sea Anemone",
+      "description": "Twelve tentacles sway one after another with glowing tips.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/anemone.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Anemone size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "fish-school",
+      "type": "registry:ui",
+      "title": "Fish School Vortex",
+      "description": "A tilted ring of fish, near ones large and far ones small.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/fish-school.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <FishSchool size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "mimosa",
+      "type": "registry:ui",
+      "title": "Mimosa",
+      "description": "Leaflet pairs open and fold in a wave that climbs the stem.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/mimosa.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Mimosa size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "dandelion",
+      "type": "registry:ui",
+      "title": "Dandelion",
+      "description": "Seeds drift out along golden-angle arms, then gather back to the head.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/dandelion.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Dandelion size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "bloom",
+      "type": "registry:ui",
+      "title": "Bloom",
+      "description": "Six layers of eight petals open one after another.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/bloom.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Bloom size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "amoeba",
+      "type": "registry:ui",
+      "title": "Amoeba",
+      "description": "A soft cell whose outline wobbles while its nucleus drifts inside.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/amoeba.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Amoeba size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "cuttlefish",
+      "type": "registry:ui",
+      "title": "Cuttlefish Skin",
+      "description": "An 8 × 8 dot grid whose sizes ripple like cuttlefish skin.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/cuttlefish.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Cuttlefish size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "compound-eye",
+      "type": "registry:ui",
+      "title": "Compound Eye",
+      "description": "Hexagonal lenses mapped onto a sphere that slowly turns.",
+      "categories": [
+        "bio"
+      ],
+      "registryDependencies": [
+        "https://loading.onemilliontools.com/r/canvas-loader.json"
+      ],
+      "files": [
+        {
+          "path": "registry/ui/compound-eye.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <CompoundEye size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    },
+    {
+      "name": "sun",
+      "type": "registry:ui",
+      "title": "Little Sun",
+      "description": "A smiling sun whose rays turn steadily and who blinks once per turn. Pure CSS and SVG.",
+      "categories": [
+        "nature"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/ui/sun.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "docs": "Usage: <Sun size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com"
+    }
+  ]
+}

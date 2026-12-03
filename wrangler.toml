@@ -1,0 +1,5 @@
+# Cloudflare Pages project for loading.onemilliontools.com (static export in ./out).
+# Deploy from the repo root with: pnpm deploy:loaders
+name = "omt-loaders"
+compatibility_date = "2024-09-23"
+pages_build_output_dir = "out"

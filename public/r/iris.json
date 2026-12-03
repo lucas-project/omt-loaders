@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "iris",
+  "type": "registry:ui",
+  "title": "Iris",
+  "description": "Seventy-two fibres radiate from a pupil that opens and closes.",
+  "registryDependencies": [
+    "https://loading.onemilliontools.com/r/canvas-loader.json"
+  ],
+  "files": [
+    {
+      "path": "registry/ui/iris.tsx",
+      "content": "/*!\n * Iris loading animation, from onemilliontools.com\n * License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\n * Keep this notice, or credit \"onemilliontools.com\" with a link, wherever you use it.\n */\n\"use client\";\n\nimport { CanvasLoader, type CanvasLoaderProps, type LoaderApi, type LoaderSpec } from \"@/components/ui/canvas-loader\";\n\nconst spec: LoaderSpec = {\n  w: 96, h: 96, label: \"Iris\",\n  create(g: LoaderApi) {\n    const { x, dot, P, TH, TAU, mix, fr, hx, pal } = g, D = Math.PI / 180, PHI = (1 + Math.sqrt(5)) / 2;\n    const N=72,rn: any[]=[],ci: any[]=[];\n      for(let i=0;i<N;i++){const f=Math.abs(Math.sin(i*12.9898)*43758.5453)%1;rn.push(33+7*f);ci.push(Math.floor(f*10))}\n      return (t=>{\n        const rp=9+7*(.5-.5*Math.cos(t*.0028)),col=P(10);\n        x.clearRect(0,0,96,96);x.lineWidth=1.1;x.lineCap='round';\n        for(let i=0;i<N;i++){\n          const a=i*TAU/N,w=.5+.5*Math.sin(i*.7-t*.004);\n          x.globalAlpha=.3+.7*w;x.strokeStyle=col[ci[i]];\n          x.beginPath();x.moveTo(48+rp*Math.cos(a),48+rp*Math.sin(a));x.lineTo(48+rn[i]*Math.cos(a),48+rn[i]*Math.sin(a));x.stroke();\n        }\n        x.globalAlpha=.5;x.strokeStyle=TH.c1;x.lineWidth=1.4;x.beginPath();x.arc(48,48,42,0,TAU);x.stroke();\n        x.globalAlpha=.95;x.strokeStyle=TH.c2;x.lineWidth=1.6;x.beginPath();x.arc(48,48,rp,0,TAU);x.stroke();\n        for(let i=0;i<36;i++){const a=i*TAU/36;dot(x,48+(rp+(24-rp)*.5+10)*Math.cos(a),48+(rp+(24-rp)*.5+10)*Math.sin(a),.9,TH.c2,.6)}\n        x.globalAlpha=1;\n      });\n  }\n};\n\nfunction Iris(props: CanvasLoaderProps) {\n  return <CanvasLoader spec={spec} {...props} />;\n}\n\nexport { Iris };\n",
+      "type": "registry:ui"
+    }
+  ],
+  "docs": "Usage: <Iris size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com",
+  "categories": [
+    "bio"
+  ]
+}

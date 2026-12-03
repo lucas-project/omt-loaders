@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "cell-division",
+  "type": "registry:ui",
+  "title": "Cell Division",
+  "description": "Metaballs split 1 → 2 → 4 → 2 → 1 and merge back, a seamless loop.",
+  "registryDependencies": [
+    "https://loading.onemilliontools.com/r/canvas-loader.json"
+  ],
+  "files": [
+    {
+      "path": "registry/ui/cell-division.tsx",
+      "content": "/*!\n * Cell Division loading animation, from onemilliontools.com\n * License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\n * Keep this notice, or credit \"onemilliontools.com\" with a link, wherever you use it.\n */\n\"use client\";\n\nimport { CanvasLoader, type CanvasLoaderProps, type LoaderApi, type LoaderSpec } from \"@/components/ui/canvas-loader\";\n\nconst spec: LoaderSpec = {\n  w: 96, h: 96, label: \"Cell Division\",\n  create(g: LoaderApi) {\n    const { x, hx, TH, TAU } = g;\n    // metaballs: four blobs whose field values add up; where the sum passes a threshold the pixel is \"cell\".\n    // They are painted into a 192 px buffer once per frame, then scaled onto the visible canvas.\n    const W = 192, buf = document.createElement(\"canvas\");\n    buf.width = buf.height = W;\n    const bg = buf.getContext(\"2d\")!, img = bg.createImageData(W, W), d = img.data;\n    const ease = (k: number) => .5 - .5 * Math.cos(Math.PI * k), r2 = 400;\n    return (t: number) => {\n      const u = (t % 4600) / 4600; // 1 -> 2 -> 4 -> 2 -> 1, ends exactly where it starts\n      let a, b;\n      if (u < .25) { a = ease(u / .25); b = 0; } else if (u < .5) { a = 1; b = ease((u - .25) / .25); } else if (u < .75) { a = 1 - ease((u - .5) / .25); b = 1; } else { a = 0; b = 1 - ease((u - .75) / .25); }\n      const ox = a * 30, oy = b * 30, B = [[96 - ox, 96 - oy], [96 + ox, 96 - oy], [96 - ox, 96 + oy], [96 + ox, 96 + oy]], [R, G, Bl] = hx(TH.c1);\n      d.fill(0);\n      for (let y = 24; y < 168; y++) for (let X = 24; X < 168; X++) {\n        let f = 0;\n        for (let i = 0; i < 4; i++) { const dx = X - B[i][0], dy = y - B[i][1]; f += r2 / (dx * dx + dy * dy + 1); }\n        const al = Math.max(0, Math.min(1, (f - 1) / .1));\n        if (al > 0) { const p = (y * W + X) * 4; d[p] = R; d[p + 1] = G; d[p + 2] = Bl; d[p + 3] = al * 235; }\n      }\n      bg.clearRect(0, 0, W, W); bg.putImageData(img, 0, 0);\n      bg.fillStyle = TH.c2; bg.globalAlpha = .95;\n      const seen = new Set();\n      B.forEach(q => { const k = q[0].toFixed(1) + \",\" + q[1].toFixed(1); if (seen.has(k)) return; seen.add(k); bg.beginPath(); bg.arc(q[0], q[1], 5, 0, TAU); bg.fill(); });\n      bg.globalAlpha = 1;\n      x.clearRect(0, 0, 96, 96); x.globalAlpha = 1;\n      x.drawImage(buf, 0, 0, 96, 96);\n    };\n  }\n};\n\nfunction CellDivision(props: CanvasLoaderProps) {\n  return <CanvasLoader spec={spec} {...props} />;\n}\n\nexport { CellDivision };\n",
+      "type": "registry:ui"
+    }
+  ],
+  "docs": "Usage: <CellDivision size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com",
+  "categories": [
+    "bio"
+  ]
+}

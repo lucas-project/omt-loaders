@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "peacock-eyespot",
+  "type": "registry:ui",
+  "title": "Peacock Eyespot",
+  "description": "Five concentric rings shrink inward in a ripple. Pure CSS and SVG.",
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "registry/ui/peacock-eyespot.tsx",
+      "content": "/*!\n * Peacock Eyespot loading animation, from onemilliontools.com\n * License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\n * Keep this notice, or credit \"onemilliontools.com\" with a link, wherever you use it.\n */\n\"use client\";\n\nimport * as React from \"react\";\n\nexport interface PeacockEyespotProps extends Omit<React.ComponentProps<\"svg\">, \"ref\"> {\n  /** Width and height in px. */\n  size?: number;\n  /** Playback speed, 1 = normal. */\n  speed?: number;\n  /** Main colour, any CSS colour. */\n  c1?: string;\n  /** Second colour, any CSS colour. */\n  c2?: string;\n}\n\nconst css = `\n.omt-eye {\n  --omt-c1: #2979FF;\n  --omt-c2: #FF9100;\n  --omt-speed: 1;\n  --omt-size: 96px;\n  width: var(--omt-size);\n  height: var(--omt-size);\n  display: block;\n}\n.omt-eye-r {\n  transform-box: fill-box;\n  transform-origin: center;\n  animation: omt-eye calc(1.3s / var(--omt-speed)) ease-in-out infinite;\n}\n.omt-eye-r.r0, .omt-eye-r.r2, .omt-eye-r.r4 { fill: var(--omt-c1); }\n.omt-eye-r.r1, .omt-eye-r.r3 { fill: var(--omt-c2); }\n.omt-eye-r.r1 { animation-delay: calc(.13s / var(--omt-speed)); }\n.omt-eye-r.r2 { animation-delay: calc(.26s / var(--omt-speed)); }\n.omt-eye-r.r3 { animation-delay: calc(.39s / var(--omt-speed)); }\n.omt-eye-r.r4 { animation-delay: calc(.52s / var(--omt-speed)); }\n@keyframes omt-eye { 0%, 100% { transform: scale(1); } 50% { transform: scale(.8); } }\n@media (prefers-reduced-motion: reduce) {\n  .omt-eye-r { animation: none; }\n}\n`;\n\nfunction PeacockEyespot({ size, speed, c1, c2, style, ...props }: PeacockEyespotProps) {\n  const vars = {\n    ...(c1 ? { \"--omt-c1\": c1 } : null),\n    ...(c2 ? { \"--omt-c2\": c2 } : null),\n    ...(speed != null ? { \"--omt-speed\": speed } : null),\n    ...(size != null ? { \"--omt-size\": size + \"px\" } : null),\n    ...style,\n  } as React.CSSProperties;\n  return (\n    <>\n      <style>{css}</style>\n    <svg className=\"omt-eye\" style={vars} {...props} viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Loading\">\n      <circle className=\"omt-eye-r r0\" cx=\"50\" cy=\"50\" r=\"44.00\"/>\n      <circle className=\"omt-eye-r r1\" cx=\"50\" cy=\"50\" r=\"27.19\"/>\n      <circle className=\"omt-eye-r r2\" cx=\"50\" cy=\"50\" r=\"16.81\"/>\n      <circle className=\"omt-eye-r r3\" cx=\"50\" cy=\"50\" r=\"10.39\"/>\n      <circle className=\"omt-eye-r r4\" cx=\"50\" cy=\"50\" r=\"6.42\"/>\n    </svg>\n    </>\n  );\n}\n\nexport { PeacockEyespot };\n",
+      "type": "registry:ui"
+    }
+  ],
+  "docs": "Usage: <PeacockEyespot size={96} speed={1} c1=\"#2979FF\" c2=\"#FF9100\" />\nFree to use under CC BY 4.0. Keep the notice in the file, or credit \"onemilliontools.com\" with a link: https://loading.onemilliontools.com",
+  "categories": [
+    "bio"
+  ]
+}
