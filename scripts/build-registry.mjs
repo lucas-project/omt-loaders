@@ -24,7 +24,7 @@ const { LOADERS } = await import(pathToFileURL(tmp).href + "?t=" + Date.now());
 
 const pascal = (s) => s.split("-").map((p) => p[0].toUpperCase() + p.slice(1)).join("");
 const url = (name) => `${SITE_URL}/r/${name}.json`;
-const credit = `Free to use under CC BY 4.0. Keep the notice in the file, or credit "onemilliontools.com" with a link: ${SITE_URL}`;
+const credit = `MIT License. A link back to onemilliontools.com is welcome but not required: ${SITE_URL}`;
 
 // 2. registry.json
 const items = [
@@ -54,9 +54,13 @@ fs.writeFileSync(
 );
 
 // 3. shadcn build -> public/r
-const bin = path.join(root, "node_modules", ".bin", process.platform === "win32" ? "shadcn.cmd" : "shadcn");
-execFileSync(fs.existsSync(bin) ? bin : "npx", fs.existsSync(bin) ? ["build", "-o", "public/r"] : ["shadcn@latest", "build", "-o", "public/r"], { cwd: root, stdio: "inherit" });
-
+// On Windows, spawning .cmd via execFileSync can throw EINVAL; run the JS entry with node.
+const shadcnJs = path.join(root, "node_modules", "shadcn", "dist", "index.js");
+if (fs.existsSync(shadcnJs)) {
+  execFileSync(process.execPath, [shadcnJs, "build", "-o", "public/r"], { cwd: root, stdio: "inherit" });
+} else {
+  execFileSync("npx", ["shadcn@latest", "build", "-o", "public/r"], { cwd: root, stdio: "inherit", shell: true });
+}
 // 4. generated modules for the site
 const read = (f) => fs.readFileSync(path.join(root, "registry", "ui", f), "utf8");
 const sources = { "canvas-loader": read("canvas-loader.tsx"), ...Object.fromEntries(LOADERS.map((l) => [l.slug, read(`${l.slug}.tsx`)])) };

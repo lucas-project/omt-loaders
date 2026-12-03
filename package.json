@@ -1,7 +1,7 @@
 {
   "name": "omt-loaders",
   "version": "1.0.0",
-  "description": "Open-source loading animations for React, installable with the shadcn CLI. Orbits, spirals, lightning. CC BY 4.0.",
+  "description": "Open-source loading animations for React, installable with the shadcn CLI. Orbits, spirals, lightning. MIT.",
   "scripts": {
     "dev": "npm run registry && next dev -p 3200",
     "registry": "node scripts/build-registry.mjs",
@@ -29,7 +29,7 @@
     "esbuild": "^0.25.0",
     "shadcn": "^2.10.0"
   },
-  "license": "CC-BY-4.0",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/lucas-project/omt-loaders.git"

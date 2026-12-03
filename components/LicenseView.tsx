@@ -7,7 +7,7 @@ export function LicenseView({ locale }: { locale: Locale }) {
   const credit = `${CREDIT_LINE}: <a href="${SITE_URL}">${CREDIT_NAME}</a>`;
   return (
     <div className="wrap prose-page">
-      <p className="kicker">CC BY 4.0</p>
+      <p className="kicker">MIT</p>
       <h1 className="detail__title">{t.h1}</h1>
       <p className="detail__blurb">
         {t.lead}{" "}

@@ -52,7 +52,7 @@ npm run build        # static export to ./out
 ### Add a loader
 
 1. Write `registry/ui/<slug>.tsx`. Canvas loaders: copy any existing one (`const spec: LoaderSpec = { w, h, label, create(g) { ...; return (t, dt) => {...} } }`
-   plus a small component that renders `<CanvasLoader spec={spec} {...props} />`). Keep the CC BY 4.0 header.
+   plus a small component that renders `<CanvasLoader spec={spec} {...props} />`). Keep the MIT header.
 2. Add one entry to `lib/registry.ts` (English and Chinese name, blurb, the maths behind it, category, period).
 3. `npm run registry && npm run check`. Commit `registry.json`, `lib/sources.generated.ts` and `components/previews.generated.tsx` too.
 
@@ -66,5 +66,4 @@ The site is a static export. `NEXT_PUBLIC_LOADERS_URL` (in `.env.production`) mu
 
 ## License
 
-[CC BY 4.0](LICENSE). Use the animations in personal and commercial projects for free; keep the notice at the top of each file,
-or credit "onemilliontools.com" with a link somewhere visible.
+[MIT](LICENSE). Free for personal and commercial use. Attribution is not required; a link back to onemilliontools.com is welcome.

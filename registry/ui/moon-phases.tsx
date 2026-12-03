@@ -1,7 +1,8 @@
 /*!
  * Moon Phases loading animation, from onemilliontools.com
- * License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
- * Keep this notice, or credit "onemilliontools.com" with a link, wherever you use it.
+ * Copyright (c) 2026 onemilliontools.com
+ * License: MIT
+ * A link back to onemilliontools.com is welcome but not required.
  */
 "use client";
 

@@ -1,7 +1,7 @@
 /**
  * Consistency check, run before publishing:
  *  - every loader in lib/registry.ts has registry/ui/<slug>.tsx and the other way round
- *  - every component carries the CC BY 4.0 notice
+ *  - every component carries the MIT notice
  *  - registry.json and public/r/*.json are up to date (run `npm run registry` first if this fails)
  *  - TypeScript is happy (strict)
  */
@@ -24,7 +24,7 @@ ok(`${slugs.length} loaders listed, ${files.length} component files`);
 
 for (const f of files) {
   const src = fs.readFileSync(path.join(root, "registry", "ui", f + ".tsx"), "utf8");
-  if (!/CC BY 4\.0/.test(src)) fail(`${f}.tsx has no CC BY 4.0 notice`);
+  if (!/License: MIT/.test(src) || !/Copyright \(c\) 2026 onemilliontools\.com/.test(src)) fail(`${f}.tsx has no MIT notice`);
   if (!/^(\/\*![\s\S]*?\*\/\s*)?"use client";/.test(src)) fail(`${f}.tsx must start with "use client"`);
   if (f !== "canvas-loader" && /OMT_SPEC|{{ATTRS}}/.test(src)) fail(`${f}.tsx still has legacy snippet markers`);
   const out = path.join(root, "public", "r", f + ".json");

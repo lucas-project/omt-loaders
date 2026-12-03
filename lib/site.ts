@@ -1,6 +1,6 @@
 export const SITE_URL = (process.env.NEXT_PUBLIC_LOADERS_URL || "https://loading.onemilliontools.com").replace(/\/$/, "");
 export const MAIN_URL = "https://onemilliontools.com";
-export const LICENSE_URL = "https://creativecommons.org/licenses/by/4.0/";
+export const LICENSE_URL = "https://opensource.org/licenses/MIT";
 export const CREDIT_NAME = "onemilliontools.com";
 
 export const LOCALES = ["en", "zh"] as const;
@@ -22,7 +22,7 @@ export function splitLocale(pathname: string): { locale: Locale; path: string } 
 
 export const CREDIT_LINE = `Loader animation by ${CREDIT_NAME}`;
 /** Public GitHub repository. Change this after you publish it. */
-export const REPO_URL = process.env.NEXT_PUBLIC_REPO_URL || "https://github.com/onemilliontools/loaders";
+export const REPO_URL = process.env.NEXT_PUBLIC_REPO_URL || "https://github.com/lucas-project/omt-loaders";
 
 /** URL of one registry item, e.g. https://loading.onemilliontools.com/r/arc-ring.json */
 export const registryUrl = (name: string) => `${SITE_URL}/r/${name}.json`;

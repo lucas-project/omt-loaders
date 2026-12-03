@@ -16,4 +16,4 @@ import { ArcRing } from "@/components/ui/arc-ring";
 
 首次安装会自动带上共用的 `canvas-loader` 运行时。也可以手动复制文件，只依赖 React 和 shadcn/ui 项目里已有的 `@/lib/utils` 的 `cn()`。
 
-开发、添加新动画、部署的步骤见 [README.md](README.md)。许可证 CC BY 4.0：可免费商用，保留文件顶部的注释，或在页面上可见处署名并链接 onemilliontools.com。
+开发、添加新动画、部署的步骤见 [README.md](README.md)。许可证 MIT：可免费商用，不强制署名；欢迎链接回 onemilliontools.com。

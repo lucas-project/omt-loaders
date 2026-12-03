@@ -10,7 +10,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
         <p>
           {t.footer.line}{" "}
           <a className="link" href={LICENSE_URL} rel="license noopener">
-            CC BY 4.0
+            MIT
           </a>
         </p>
         <nav aria-label="Footer" className="site-footer__nav">
