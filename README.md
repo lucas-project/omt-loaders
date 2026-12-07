@@ -1,7 +1,7 @@
 # omt-loaders
 
 Loading animations for React, drawn from mathematics: orbits, spirals, lightning, flocks.
-33 animations, each one a single component you add with the [shadcn CLI](https://ui.shadcn.com/docs/cli) and own from then on.
+**143 animations** in the gallery. Install with the [shadcn CLI](https://ui.shadcn.com/docs/cli), or copy HTML / React snippets from the site.
 
 **Gallery and live editor:** https://loading.onemilliontools.com
 
