@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { DICT } from "../lib/i18n";
-import { LICENSE_URL, MAIN_URL, pathFor, type Locale } from "../lib/site";
+import { LICENSE_URL, MAIN_URL, TOOL_LINK_LIST, pathFor, type Locale } from "../lib/site";
 
 export function SiteFooter({ locale }: { locale: Locale }) {
   const t = DICT[locale];
@@ -25,6 +25,16 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           </a>
         </nav>
       </div>
+      {locale === "en" && (
+        <div className="wrap site-footer__tools">
+          <span className="site-footer__tools-label">More on onemilliontools.com</span>
+          {TOOL_LINK_LIST.map((tool) => (
+            <a key={tool.href} className="link" href={tool.href} target="_blank" rel="noopener noreferrer">
+              {tool.label}
+            </a>
+          ))}
+        </div>
+      )}
     </footer>
   );
 }

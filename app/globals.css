@@ -193,6 +193,8 @@ img, svg, canvas { max-width: 100%; }
 .site-footer__row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; }
 .site-footer__nav { display: flex; flex-wrap: wrap; gap: 4px 24px; }
 .site-footer__nav .link, .site-footer .link { display: inline-flex; align-items: center; min-height: 44px; }
+.site-footer__tools { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; margin-top: 4px; color: var(--ink-3); font-size: 13px; }
+.site-footer__tools-label { margin-right: 2px; }
 
 /* responsive */
 @media (max-width: 1100px) {
@@ -230,6 +232,7 @@ img, svg, canvas { max-width: 100%; }
 @media (min-width: 900px) { .faq__grid { grid-template-columns: 1fr 1.2fr; gap: 72px; } }
 .faq .h2 { margin-bottom: 16px; }
 .faq .code { margin-top: 16px; }
+.home-tools { margin-top: 16px; }
 .faq__item { border-top: 1px solid var(--line, rgba(0,0,0,.12)); padding: 14px 0; }
 .faq__item:last-of-type { border-bottom: 1px solid var(--line, rgba(0,0,0,.12)); }
 .faq__item summary { cursor: pointer; font-weight: 600; list-style-position: inside; }
