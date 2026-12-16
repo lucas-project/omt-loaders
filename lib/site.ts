@@ -3,6 +3,15 @@ export const MAIN_URL = "https://onemilliontools.com";
 export const LICENSE_URL = "https://opensource.org/license/mit";
 export const CREDIT_NAME = "onemilliontools.com";
 
+/** English One Million Tools pages. Shown on English pages only. */
+export const TOOL_LINKS = {
+  compressor: { href: `${MAIN_URL}/image/image-compressor`, label: "Image compressor" },
+  screenshots: { href: `${MAIN_URL}/image/app-store-screenshot-maker`, label: "App Store screenshots" },
+  excel: { href: `${MAIN_URL}/image/image-table-to-excel`, label: "Image to Excel" },
+  grid: { href: `${MAIN_URL}/image/image-grid-splitter`, label: "Image grid split" },
+} as const;
+export const TOOL_LINK_LIST = Object.values(TOOL_LINKS);
+
 export const LOCALES = ["en", "zh"] as const;
 export type Locale = (typeof LOCALES)[number];
 

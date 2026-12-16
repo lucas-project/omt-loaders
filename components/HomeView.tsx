@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { DICT } from "../lib/i18n";
 import { PRESETS, SPEED_MAX, SPEED_MIN } from "../lib/presets";
 import { LOADERS, activeCategories, getLoader, type CategoryId } from "../lib/registry";
-import { pathFor, registryUrl, type Locale } from "../lib/site";
+import { MAIN_URL, TOOL_LINKS, pathFor, registryUrl, type Locale } from "../lib/site";
 import { LoaderCard } from "./LoaderCard";
 import { LoaderPreview } from "./LoaderPreview";
 import { useStudio } from "./StudioProvider";
@@ -149,6 +149,31 @@ export function HomeView({ locale }: { locale: Locale }) {
               {t.home.installTitle}
             </h2>
             <p className="prose">{t.home.installBody}</p>
+            {locale === "en" && (
+              <p className="prose home-tools">
+                More free tools on{" "}
+                <a className="link" href={MAIN_URL} rel="noopener">
+                  onemilliontools.com
+                </a>
+                : an{" "}
+                <a className="link" href={TOOL_LINKS.compressor.href} target="_blank" rel="noopener noreferrer">
+                  image compressor
+                </a>
+                , an{" "}
+                <a className="link" href={TOOL_LINKS.screenshots.href} target="_blank" rel="noopener noreferrer">
+                  App Store screenshot maker
+                </a>
+                ,{" "}
+                <a className="link" href={TOOL_LINKS.excel.href} target="_blank" rel="noopener noreferrer">
+                  image to Excel
+                </a>
+                , and{" "}
+                <a className="link" href={TOOL_LINKS.grid.href} target="_blank" rel="noopener noreferrer">
+                  image grid split
+                </a>
+                .
+              </p>
+            )}
             <pre className="code" tabIndex={0}>
               <code>{`npx shadcn@latest add ${registryUrl("arc-ring")}`}</code>
             </pre>
